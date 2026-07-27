@@ -11,10 +11,11 @@ GameObject:
   - component: {fileID: 6718702362520737434}
   - component: {fileID: 2760818156289262006}
   - component: {fileID: 7466422134804152752}
-  - component: {fileID: 6143878881764693477}
+  - component: {fileID: -2866550246453703742}
+  - component: {fileID: 7582207864888049362}
   m_Layer: 0
   m_Name: GameObject (2)
-  m_TagString: Untagged
+  m_TagString: Item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -120,8 +121,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!61 &6143878881764693477
-BoxCollider2D:
+--- !u!58 &-2866550246453703742
+CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -154,15 +155,18 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.14948368, y: -0.07474446}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 10.18, y: 7.45}
-    newSize: {x: 12.14, y: 3.41}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 9.000824, y: 6.549175}
-  m_EdgeRadius: 0
+  m_Offset: {x: -0.25333166, y: 0.015835762}
+  m_Radius: 3.3641744
+--- !u!114 &7582207864888049362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60344155744623555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1021bed4318d9d74d84d98ccde9bd10c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AestheticScript
+  aesthetic: 0

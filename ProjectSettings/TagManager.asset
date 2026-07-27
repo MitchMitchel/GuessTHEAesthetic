@@ -3,7 +3,15 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - CottageCore
+  - Y2K
+  - GoblinCore
+  - DarkAcademia
+  - VaporWave
+  - SteamPunk
+  - Aesthetic
+  - Item
   layers:
   - Default
   - TransparentFX
